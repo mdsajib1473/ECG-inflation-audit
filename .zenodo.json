@@ -1,0 +1,9 @@
+{
+  "title": "Quantifying patient leakage and oversampling inflation in electrocardiogram arrhythmia classifiers: code and results",
+  "upload_type": "software",
+  "description": "Code, patient splits, per-run predictions and result tables for a controlled audit of split- and oversampling-induced inflation in ECG beat classification on the MIT-BIH Arrhythmia, St Petersburg INCART and MIT-BIH Supraventricular Arrhythmia databases.",
+  "creators": [{"name": "Ahammad, Md Sajib", "affiliation": "Daffodil International University"}],
+  "license": "MIT",
+  "keywords": ["electrocardiogram", "arrhythmia", "data leakage", "patient-wise evaluation", "SMOTE"],
+  "version": "1.0.0"
+}
